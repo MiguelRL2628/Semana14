@@ -1,0 +1,30 @@
+========================================================================
+REPORTE AUTOMÁTICO DE ENTRADAS Y SALIDAS DE ALMACÉN
+Generado: 15/12/2026 21:32
+Periodo : 2026-09-01 al 2026-11-30 (91 días)
+========================================================================
+
+RESUMEN GENERAL
+  Movimientos totales : 576 (70 entradas, 506 salidas)
+  Unidades ingresadas : 30,799  (S/ 186,438.12)
+  Unidades despachadas: 27,694  (S/ 164,574.80)
+  Stock final         : 3,105 unidades (S/ 22,143.38)
+
+ESTADÍSTICA DE SALIDAS (unidades por despacho)
+  Media 54.7 | Mediana 11.0 | Desv. est. 115.0 | Mín 2 | Máx 499
+
+DETALLE POR PRODUCTO
+Cód   Producto                          Entr.   Sal.  Stock  Rot.
+P003  Ladrillo King Kong 18H            24841  22516   2325   9.7
+P002  Fierro corrugado 1/2 in            1698   1468    230   6.4
+P001  Cemento Portland 42.5 kg           1442   1315    127  10.4
+P005  Tubo PVC 4 in x 3 m                 588    520     68   7.6
+P008  Guantes de cuero (par)              536    457     79   5.8
+P009  Clavos 3 in (kg)                    522    416    106   3.9
+P004  Pintura látex 4 L                   377    347     30  11.6
+P007  Casco de seguridad                  320    266     54   4.9
+P010  Alambre N°16 (kg)                   304    247     57   4.3
+P006  Cable eléctrico 2.5 mm (rollo)      171    142     29   4.9
+
+PRODUCTO CON MAYOR SALIDA: Ladrillo King Kong 18H (22,516 und)
+========================================================================

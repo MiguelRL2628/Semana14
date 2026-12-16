@@ -1,0 +1,577 @@
+fecha,codigo,producto,categoria,tipo_movimiento,cantidad,costo_unitario,documento
+2026-09-01,P001,Cemento Portland 42.5 kg,Construcción,ENTRADA,120,24.5,INV-0001
+2026-09-01,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,150,38.0,INV-0002
+2026-09-01,P003,Ladrillo King Kong 18H,Construcción,ENTRADA,3000,1.1,INV-0003
+2026-09-01,P004,Pintura látex 4 L,Acabados,ENTRADA,60,52.0,INV-0004
+2026-09-01,P005,Tubo PVC 4 in x 3 m,Gasfitería,ENTRADA,80,19.8,INV-0005
+2026-09-01,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,ENTRADA,40,95.0,INV-0006
+2026-09-01,P007,Casco de seguridad,Seguridad,ENTRADA,50,14.0,INV-0007
+2026-09-01,P008,Guantes de cuero (par),Seguridad,ENTRADA,100,6.5,INV-0008
+2026-09-01,P009,Clavos 3 in (kg),Ferretería,ENTRADA,90,4.8,INV-0009
+2026-09-01,P010,Alambre N°16 (kg),Ferretería,ENTRADA,70,5.2,INV-0010
+2026-09-01,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,30,24.5,GR-0011
+2026-09-01,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,26,38.0,GR-0012
+2026-09-01,P004,Pintura látex 4 L,Acabados,SALIDA,7,52.0,GR-0013
+2026-09-01,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,5,19.8,GR-0014
+2026-09-01,P007,Casco de seguridad,Seguridad,SALIDA,9,14.0,GR-0015
+2026-09-01,P008,Guantes de cuero (par),Seguridad,SALIDA,6,6.5,GR-0016
+2026-09-01,P009,Clavos 3 in (kg),Ferretería,SALIDA,9,4.8,GR-0017
+2026-09-01,P010,Alambre N°16 (kg),Ferretería,SALIDA,7,5.2,GR-0018
+2026-09-02,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,28,24.5,GR-0019
+2026-09-02,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,14,38.0,GR-0020
+2026-09-02,P003,Ladrillo King Kong 18H,Construcción,SALIDA,490,1.1,GR-0021
+2026-09-02,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,14,19.8,GR-0022
+2026-09-02,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,6,95.0,GR-0023
+2026-09-02,P007,Casco de seguridad,Seguridad,SALIDA,4,14.0,GR-0024
+2026-09-02,P008,Guantes de cuero (par),Seguridad,SALIDA,18,6.5,GR-0025
+2026-09-02,P010,Alambre N°16 (kg),Ferretería,SALIDA,10,5.2,GR-0026
+2026-09-03,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,30,38.0,GR-0027
+2026-09-03,P003,Ladrillo King Kong 18H,Construcción,SALIDA,207,1.1,GR-0028
+2026-09-03,P004,Pintura látex 4 L,Acabados,SALIDA,8,52.0,GR-0029
+2026-09-03,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,5,19.8,GR-0030
+2026-09-03,P007,Casco de seguridad,Seguridad,SALIDA,6,14.0,GR-0031
+2026-09-03,P008,Guantes de cuero (par),Seguridad,SALIDA,14,6.5,GR-0032
+2026-09-03,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0033
+2026-09-04,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,10,24.5,GR-0034
+2026-09-04,P001,Cemento Portland 42.5 kg,Construcción,ENTRADA,127,24.0,OC-0035
+2026-09-04,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,31,38.0,GR-0036
+2026-09-04,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,133,37.96,OC-0037
+2026-09-04,P003,Ladrillo King Kong 18H,Construcción,SALIDA,423,1.1,GR-0038
+2026-09-04,P004,Pintura látex 4 L,Acabados,SALIDA,7,52.0,GR-0039
+2026-09-04,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,10,19.8,GR-0040
+2026-09-04,P008,Guantes de cuero (par),Seguridad,SALIDA,11,6.5,GR-0041
+2026-09-04,P009,Clavos 3 in (kg),Ferretería,SALIDA,13,4.8,GR-0042
+2026-09-05,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,12,24.5,GR-0043
+2026-09-05,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,18,38.0,GR-0044
+2026-09-05,P003,Ladrillo King Kong 18H,Construcción,SALIDA,159,1.1,GR-0045
+2026-09-05,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,10,19.8,GR-0046
+2026-09-05,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,6,95.0,GR-0047
+2026-09-05,P007,Casco de seguridad,Seguridad,SALIDA,10,14.0,GR-0048
+2026-09-05,P008,Guantes de cuero (par),Seguridad,SALIDA,9,6.5,GR-0049
+2026-09-05,P009,Clavos 3 in (kg),Ferretería,SALIDA,4,4.8,GR-0050
+2026-09-07,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,16,24.5,GR-0051
+2026-09-07,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,13,38.0,GR-0052
+2026-09-07,P003,Ladrillo King Kong 18H,Construcción,SALIDA,309,1.1,GR-0053
+2026-09-07,P004,Pintura látex 4 L,Acabados,SALIDA,3,52.0,GR-0054
+2026-09-07,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,8,19.8,GR-0055
+2026-09-07,P009,Clavos 3 in (kg),Ferretería,SALIDA,6,4.8,GR-0056
+2026-09-08,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,16,24.5,GR-0057
+2026-09-08,P003,Ladrillo King Kong 18H,Construcción,SALIDA,277,1.1,GR-0058
+2026-09-08,P003,Ladrillo King Kong 18H,Construcción,ENTRADA,3752,1.09,OC-0059
+2026-09-08,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,6,95.0,GR-0060
+2026-09-08,P009,Clavos 3 in (kg),Ferretería,SALIDA,14,4.8,GR-0061
+2026-09-09,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,20,24.5,GR-0062
+2026-09-09,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,22,38.0,GR-0063
+2026-09-09,P003,Ladrillo King Kong 18H,Construcción,SALIDA,310,1.1,GR-0064
+2026-09-09,P004,Pintura látex 4 L,Acabados,SALIDA,12,52.0,GR-0065
+2026-09-09,P004,Pintura látex 4 L,Acabados,ENTRADA,63,51.78,OC-0066
+2026-09-09,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,2,95.0,GR-0067
+2026-09-09,P007,Casco de seguridad,Seguridad,SALIDA,3,14.0,GR-0068
+2026-09-09,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0069
+2026-09-09,P009,Clavos 3 in (kg),Ferretería,ENTRADA,68,4.91,OC-0070
+2026-09-09,P010,Alambre N°16 (kg),Ferretería,SALIDA,4,5.2,GR-0071
+2026-09-10,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,19,24.5,GR-0072
+2026-09-10,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,23,38.0,GR-0073
+2026-09-10,P003,Ladrillo King Kong 18H,Construcción,SALIDA,263,1.1,GR-0074
+2026-09-10,P004,Pintura látex 4 L,Acabados,SALIDA,5,52.0,GR-0075
+2026-09-10,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,14,19.8,GR-0076
+2026-09-11,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,30,24.5,GR-0077
+2026-09-11,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,23,38.0,GR-0078
+2026-09-11,P003,Ladrillo King Kong 18H,Construcción,SALIDA,390,1.1,GR-0079
+2026-09-11,P004,Pintura látex 4 L,Acabados,SALIDA,4,52.0,GR-0080
+2026-09-11,P005,Tubo PVC 4 in x 3 m,Gasfitería,ENTRADA,75,20.32,OC-0081
+2026-09-11,P007,Casco de seguridad,Seguridad,SALIDA,4,14.0,GR-0082
+2026-09-11,P007,Casco de seguridad,Seguridad,ENTRADA,59,14.31,OC-0083
+2026-09-11,P010,Alambre N°16 (kg),Ferretería,SALIDA,7,5.2,GR-0084
+2026-09-12,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,20,24.5,GR-0085
+2026-09-12,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,24,38.0,GR-0086
+2026-09-12,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,183,38.5,OC-0087
+2026-09-12,P003,Ladrillo King Kong 18H,Construcción,SALIDA,191,1.1,GR-0088
+2026-09-12,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,14,19.8,GR-0089
+2026-09-14,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,19,24.5,GR-0090
+2026-09-14,P003,Ladrillo King Kong 18H,Construcción,SALIDA,378,1.1,GR-0091
+2026-09-14,P004,Pintura látex 4 L,Acabados,SALIDA,8,52.0,GR-0092
+2026-09-14,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,6,19.8,GR-0093
+2026-09-14,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,6,95.0,GR-0094
+2026-09-14,P009,Clavos 3 in (kg),Ferretería,SALIDA,11,4.8,GR-0095
+2026-09-14,P010,Alambre N°16 (kg),Ferretería,SALIDA,4,5.2,GR-0096
+2026-09-15,P001,Cemento Portland 42.5 kg,Construcción,ENTRADA,143,24.65,OC-0097
+2026-09-15,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,34,38.0,GR-0098
+2026-09-15,P004,Pintura látex 4 L,Acabados,SALIDA,6,52.0,GR-0099
+2026-09-15,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,5,95.0,GR-0100
+2026-09-15,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,ENTRADA,45,97.7,OC-0101
+2026-09-15,P009,Clavos 3 in (kg),Ferretería,SALIDA,5,4.8,GR-0102
+2026-09-15,P010,Alambre N°16 (kg),Ferretería,SALIDA,4,5.2,GR-0103
+2026-09-16,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,29,24.5,GR-0104
+2026-09-16,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,10,38.0,GR-0105
+2026-09-16,P003,Ladrillo King Kong 18H,Construcción,SALIDA,459,1.1,GR-0106
+2026-09-16,P007,Casco de seguridad,Seguridad,SALIDA,4,14.0,GR-0107
+2026-09-16,P010,Alambre N°16 (kg),Ferretería,SALIDA,8,5.2,GR-0108
+2026-09-17,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,14,24.5,GR-0109
+2026-09-17,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,29,38.0,GR-0110
+2026-09-17,P003,Ladrillo King Kong 18H,Construcción,SALIDA,261,1.1,GR-0111
+2026-09-17,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,11,19.8,GR-0112
+2026-09-17,P008,Guantes de cuero (par),Seguridad,SALIDA,14,6.5,GR-0113
+2026-09-17,P008,Guantes de cuero (par),Seguridad,ENTRADA,85,6.64,OC-0114
+2026-09-17,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0115
+2026-09-18,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,24,24.5,GR-0116
+2026-09-18,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,19,38.0,GR-0117
+2026-09-18,P003,Ladrillo King Kong 18H,Construcción,SALIDA,475,1.1,GR-0118
+2026-09-18,P004,Pintura látex 4 L,Acabados,SALIDA,5,52.0,GR-0119
+2026-09-18,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,4,19.8,GR-0120
+2026-09-18,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,2,95.0,GR-0121
+2026-09-18,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0122
+2026-09-19,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,27,24.5,GR-0123
+2026-09-19,P003,Ladrillo King Kong 18H,Construcción,SALIDA,276,1.1,GR-0124
+2026-09-19,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,9,19.8,GR-0125
+2026-09-19,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,6,95.0,GR-0126
+2026-09-19,P008,Guantes de cuero (par),Seguridad,SALIDA,5,6.5,GR-0127
+2026-09-19,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0128
+2026-09-19,P010,Alambre N°16 (kg),Ferretería,SALIDA,6,5.2,GR-0129
+2026-09-21,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,24,24.5,GR-0130
+2026-09-21,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,22,38.0,GR-0131
+2026-09-21,P003,Ladrillo King Kong 18H,Construcción,SALIDA,376,1.1,GR-0132
+2026-09-21,P004,Pintura látex 4 L,Acabados,SALIDA,4,52.0,GR-0133
+2026-09-21,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,13,19.8,GR-0134
+2026-09-21,P007,Casco de seguridad,Seguridad,SALIDA,6,14.0,GR-0135
+2026-09-21,P008,Guantes de cuero (par),Seguridad,SALIDA,13,6.5,GR-0136
+2026-09-21,P009,Clavos 3 in (kg),Ferretería,SALIDA,12,4.8,GR-0137
+2026-09-21,P010,Alambre N°16 (kg),Ferretería,ENTRADA,52,5.07,OC-0138
+2026-09-22,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,28,24.5,GR-0139
+2026-09-22,P001,Cemento Portland 42.5 kg,Construcción,ENTRADA,127,24.9,OC-0140
+2026-09-22,P003,Ladrillo King Kong 18H,Construcción,SALIDA,447,1.1,GR-0141
+2026-09-22,P003,Ladrillo King Kong 18H,Construcción,ENTRADA,4062,1.07,OC-0142
+2026-09-22,P004,Pintura látex 4 L,Acabados,SALIDA,10,52.0,GR-0143
+2026-09-22,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,12,19.8,GR-0144
+2026-09-22,P005,Tubo PVC 4 in x 3 m,Gasfitería,ENTRADA,74,20.36,OC-0145
+2026-09-22,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,6,95.0,GR-0146
+2026-09-22,P007,Casco de seguridad,Seguridad,SALIDA,7,14.0,GR-0147
+2026-09-22,P008,Guantes de cuero (par),Seguridad,SALIDA,12,6.5,GR-0148
+2026-09-23,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,9,24.5,GR-0149
+2026-09-23,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,20,38.0,GR-0150
+2026-09-23,P003,Ladrillo King Kong 18H,Construcción,SALIDA,181,1.1,GR-0151
+2026-09-23,P004,Pintura látex 4 L,Acabados,SALIDA,6,52.0,GR-0152
+2026-09-23,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,5,19.8,GR-0153
+2026-09-23,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,3,95.0,GR-0154
+2026-09-23,P008,Guantes de cuero (par),Seguridad,SALIDA,7,6.5,GR-0155
+2026-09-23,P010,Alambre N°16 (kg),Ferretería,SALIDA,8,5.2,GR-0156
+2026-09-24,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,14,24.5,GR-0157
+2026-09-24,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,32,38.0,GR-0158
+2026-09-24,P003,Ladrillo King Kong 18H,Construcción,SALIDA,373,1.1,GR-0159
+2026-09-24,P004,Pintura látex 4 L,Acabados,SALIDA,11,52.0,GR-0160
+2026-09-24,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,10,19.8,GR-0161
+2026-09-24,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,3,95.0,GR-0162
+2026-09-24,P008,Guantes de cuero (par),Seguridad,SALIDA,16,6.5,GR-0163
+2026-09-24,P010,Alambre N°16 (kg),Ferretería,SALIDA,6,5.2,GR-0164
+2026-09-25,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,9,24.5,GR-0165
+2026-09-25,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,16,38.0,GR-0166
+2026-09-25,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,135,37.38,OC-0167
+2026-09-25,P003,Ladrillo King Kong 18H,Construcción,SALIDA,494,1.1,GR-0168
+2026-09-25,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,8,19.8,GR-0169
+2026-09-25,P007,Casco de seguridad,Seguridad,SALIDA,5,14.0,GR-0170
+2026-09-25,P008,Guantes de cuero (par),Seguridad,SALIDA,17,6.5,GR-0171
+2026-09-25,P009,Clavos 3 in (kg),Ferretería,SALIDA,6,4.8,GR-0172
+2026-09-25,P010,Alambre N°16 (kg),Ferretería,SALIDA,9,5.2,GR-0173
+2026-09-26,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,16,24.5,GR-0174
+2026-09-26,P003,Ladrillo King Kong 18H,Construcción,SALIDA,273,1.1,GR-0175
+2026-09-26,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,6,19.8,GR-0176
+2026-09-28,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,30,38.0,GR-0177
+2026-09-28,P003,Ladrillo King Kong 18H,Construcción,SALIDA,213,1.1,GR-0178
+2026-09-28,P004,Pintura látex 4 L,Acabados,SALIDA,9,52.0,GR-0179
+2026-09-28,P004,Pintura látex 4 L,Acabados,ENTRADA,71,51.45,OC-0180
+2026-09-28,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,8,19.8,GR-0181
+2026-09-28,P008,Guantes de cuero (par),Seguridad,SALIDA,15,6.5,GR-0182
+2026-09-28,P008,Guantes de cuero (par),Seguridad,ENTRADA,93,6.4,OC-0183
+2026-09-28,P010,Alambre N°16 (kg),Ferretería,SALIDA,10,5.2,GR-0184
+2026-09-29,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,30,24.5,GR-0185
+2026-09-29,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,22,38.0,GR-0186
+2026-09-29,P003,Ladrillo King Kong 18H,Construcción,SALIDA,442,1.1,GR-0187
+2026-09-29,P004,Pintura látex 4 L,Acabados,SALIDA,4,52.0,GR-0188
+2026-09-29,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,12,19.8,GR-0189
+2026-09-29,P007,Casco de seguridad,Seguridad,SALIDA,10,14.0,GR-0190
+2026-09-30,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,22,24.5,GR-0191
+2026-09-30,P001,Cemento Portland 42.5 kg,Construcción,ENTRADA,142,24.6,OC-0192
+2026-09-30,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,18,38.0,GR-0193
+2026-09-30,P003,Ladrillo King Kong 18H,Construcción,SALIDA,337,1.1,GR-0194
+2026-09-30,P004,Pintura látex 4 L,Acabados,SALIDA,5,52.0,GR-0195
+2026-09-30,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,5,95.0,GR-0196
+2026-09-30,P010,Alambre N°16 (kg),Ferretería,SALIDA,3,5.2,GR-0197
+2026-10-01,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,8,24.5,GR-0198
+2026-10-01,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,23,38.0,GR-0199
+2026-10-01,P003,Ladrillo King Kong 18H,Construcción,SALIDA,239,1.1,GR-0200
+2026-10-01,P004,Pintura látex 4 L,Acabados,SALIDA,5,52.0,GR-0201
+2026-10-01,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,7,19.8,GR-0202
+2026-10-01,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,2,95.0,GR-0203
+2026-10-01,P007,Casco de seguridad,Seguridad,SALIDA,4,14.0,GR-0204
+2026-10-01,P009,Clavos 3 in (kg),Ferretería,SALIDA,4,4.8,GR-0205
+2026-10-01,P010,Alambre N°16 (kg),Ferretería,SALIDA,4,5.2,GR-0206
+2026-10-02,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,8,24.5,GR-0207
+2026-10-02,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,27,38.0,GR-0208
+2026-10-02,P003,Ladrillo King Kong 18H,Construcción,SALIDA,176,1.1,GR-0209
+2026-10-02,P004,Pintura látex 4 L,Acabados,SALIDA,12,52.0,GR-0210
+2026-10-02,P007,Casco de seguridad,Seguridad,SALIDA,3,14.0,GR-0211
+2026-10-02,P009,Clavos 3 in (kg),Ferretería,SALIDA,4,4.8,GR-0212
+2026-10-02,P010,Alambre N°16 (kg),Ferretería,SALIDA,4,5.2,GR-0213
+2026-10-03,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,14,24.5,GR-0214
+2026-10-03,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,10,38.0,GR-0215
+2026-10-03,P003,Ladrillo King Kong 18H,Construcción,SALIDA,304,1.1,GR-0216
+2026-10-03,P004,Pintura látex 4 L,Acabados,SALIDA,3,52.0,GR-0217
+2026-10-03,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,7,19.8,GR-0218
+2026-10-03,P008,Guantes de cuero (par),Seguridad,SALIDA,8,6.5,GR-0219
+2026-10-03,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0220
+2026-10-05,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,23,24.5,GR-0221
+2026-10-05,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,35,38.0,GR-0222
+2026-10-05,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,139,38.27,OC-0223
+2026-10-05,P003,Ladrillo King Kong 18H,Construcción,SALIDA,394,1.1,GR-0224
+2026-10-05,P004,Pintura látex 4 L,Acabados,SALIDA,4,52.0,GR-0225
+2026-10-05,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,3,95.0,GR-0226
+2026-10-05,P007,Casco de seguridad,Seguridad,SALIDA,9,14.0,GR-0227
+2026-10-05,P008,Guantes de cuero (par),Seguridad,SALIDA,9,6.5,GR-0228
+2026-10-05,P009,Clavos 3 in (kg),Ferretería,SALIDA,12,4.8,GR-0229
+2026-10-05,P009,Clavos 3 in (kg),Ferretería,ENTRADA,65,4.67,OC-0230
+2026-10-06,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,15,24.5,GR-0231
+2026-10-06,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,10,38.0,GR-0232
+2026-10-06,P004,Pintura látex 4 L,Acabados,SALIDA,11,52.0,GR-0233
+2026-10-06,P009,Clavos 3 in (kg),Ferretería,SALIDA,10,4.8,GR-0234
+2026-10-07,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,14,24.5,GR-0235
+2026-10-07,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,35,38.0,GR-0236
+2026-10-07,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,7,19.8,GR-0237
+2026-10-07,P005,Tubo PVC 4 in x 3 m,Gasfitería,ENTRADA,80,20.06,OC-0238
+2026-10-08,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,22,24.5,GR-0239
+2026-10-08,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,33,38.0,GR-0240
+2026-10-08,P003,Ladrillo King Kong 18H,Construcción,SALIDA,475,1.1,GR-0241
+2026-10-08,P004,Pintura látex 4 L,Acabados,SALIDA,9,52.0,GR-0242
+2026-10-08,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,4,95.0,GR-0243
+2026-10-08,P007,Casco de seguridad,Seguridad,SALIDA,8,14.0,GR-0244
+2026-10-08,P007,Casco de seguridad,Seguridad,ENTRADA,52,13.77,OC-0245
+2026-10-08,P009,Clavos 3 in (kg),Ferretería,SALIDA,5,4.8,GR-0246
+2026-10-08,P010,Alambre N°16 (kg),Ferretería,SALIDA,10,5.2,GR-0247
+2026-10-09,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,25,24.5,GR-0248
+2026-10-09,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,19,38.0,GR-0249
+2026-10-09,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,8,19.8,GR-0250
+2026-10-09,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,5,95.0,GR-0251
+2026-10-09,P007,Casco de seguridad,Seguridad,SALIDA,10,14.0,GR-0252
+2026-10-09,P008,Guantes de cuero (par),Seguridad,SALIDA,17,6.5,GR-0253
+2026-10-09,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0254
+2026-10-10,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,18,24.5,GR-0255
+2026-10-10,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,12,38.0,GR-0256
+2026-10-10,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,167,38.04,OC-0257
+2026-10-10,P003,Ladrillo King Kong 18H,Construcción,SALIDA,251,1.1,GR-0258
+2026-10-10,P008,Guantes de cuero (par),Seguridad,SALIDA,11,6.5,GR-0259
+2026-10-10,P009,Clavos 3 in (kg),Ferretería,SALIDA,5,4.8,GR-0260
+2026-10-10,P010,Alambre N°16 (kg),Ferretería,SALIDA,10,5.2,GR-0261
+2026-10-10,P010,Alambre N°16 (kg),Ferretería,ENTRADA,53,5.35,OC-0262
+2026-10-12,P001,Cemento Portland 42.5 kg,Construcción,ENTRADA,175,24.84,OC-0263
+2026-10-12,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,31,38.0,GR-0264
+2026-10-12,P003,Ladrillo King Kong 18H,Construcción,ENTRADA,3920,1.09,OC-0265
+2026-10-12,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,10,19.8,GR-0266
+2026-10-12,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,4,95.0,GR-0267
+2026-10-12,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,ENTRADA,44,93.18,OC-0268
+2026-10-12,P008,Guantes de cuero (par),Seguridad,SALIDA,11,6.5,GR-0269
+2026-10-13,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,22,24.5,GR-0270
+2026-10-13,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,11,38.0,GR-0271
+2026-10-13,P003,Ladrillo King Kong 18H,Construcción,SALIDA,297,1.1,GR-0272
+2026-10-13,P004,Pintura látex 4 L,Acabados,SALIDA,4,52.0,GR-0273
+2026-10-13,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,4,19.8,GR-0274
+2026-10-13,P007,Casco de seguridad,Seguridad,SALIDA,5,14.0,GR-0275
+2026-10-14,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,12,24.5,GR-0276
+2026-10-14,P003,Ladrillo King Kong 18H,Construcción,SALIDA,398,1.1,GR-0277
+2026-10-14,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,7,19.8,GR-0278
+2026-10-14,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,4,95.0,GR-0279
+2026-10-14,P007,Casco de seguridad,Seguridad,SALIDA,3,14.0,GR-0280
+2026-10-14,P010,Alambre N°16 (kg),Ferretería,SALIDA,4,5.2,GR-0281
+2026-10-15,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,23,24.5,GR-0282
+2026-10-15,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,33,38.0,GR-0283
+2026-10-15,P003,Ladrillo King Kong 18H,Construcción,SALIDA,310,1.1,GR-0284
+2026-10-15,P004,Pintura látex 4 L,Acabados,SALIDA,8,52.0,GR-0285
+2026-10-15,P004,Pintura látex 4 L,Acabados,ENTRADA,69,51.26,OC-0286
+2026-10-15,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,12,19.8,GR-0287
+2026-10-15,P007,Casco de seguridad,Seguridad,SALIDA,7,14.0,GR-0288
+2026-10-15,P009,Clavos 3 in (kg),Ferretería,SALIDA,12,4.8,GR-0289
+2026-10-16,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,16,38.0,GR-0290
+2026-10-16,P003,Ladrillo King Kong 18H,Construcción,SALIDA,439,1.1,GR-0291
+2026-10-16,P004,Pintura látex 4 L,Acabados,SALIDA,12,52.0,GR-0292
+2026-10-16,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,12,19.8,GR-0293
+2026-10-16,P010,Alambre N°16 (kg),Ferretería,SALIDA,10,5.2,GR-0294
+2026-10-17,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,15,24.5,GR-0295
+2026-10-17,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,21,38.0,GR-0296
+2026-10-17,P003,Ladrillo King Kong 18H,Construcción,SALIDA,421,1.1,GR-0297
+2026-10-17,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,9,19.8,GR-0298
+2026-10-17,P007,Casco de seguridad,Seguridad,SALIDA,7,14.0,GR-0299
+2026-10-17,P010,Alambre N°16 (kg),Ferretería,SALIDA,3,5.2,GR-0300
+2026-10-19,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,9,24.5,GR-0301
+2026-10-19,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,11,38.0,GR-0302
+2026-10-19,P003,Ladrillo King Kong 18H,Construcción,SALIDA,179,1.1,GR-0303
+2026-10-19,P004,Pintura látex 4 L,Acabados,SALIDA,7,52.0,GR-0304
+2026-10-19,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,8,19.8,GR-0305
+2026-10-19,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,4,95.0,GR-0306
+2026-10-19,P008,Guantes de cuero (par),Seguridad,SALIDA,8,6.5,GR-0307
+2026-10-20,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,27,24.5,GR-0308
+2026-10-20,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,34,38.0,GR-0309
+2026-10-20,P003,Ladrillo King Kong 18H,Construcción,SALIDA,382,1.1,GR-0310
+2026-10-20,P004,Pintura látex 4 L,Acabados,SALIDA,11,52.0,GR-0311
+2026-10-20,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0312
+2026-10-20,P009,Clavos 3 in (kg),Ferretería,ENTRADA,64,4.88,OC-0313
+2026-10-20,P010,Alambre N°16 (kg),Ferretería,SALIDA,3,5.2,GR-0314
+2026-10-21,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,21,24.5,GR-0315
+2026-10-21,P003,Ladrillo King Kong 18H,Construcción,SALIDA,449,1.1,GR-0316
+2026-10-21,P004,Pintura látex 4 L,Acabados,SALIDA,9,52.0,GR-0317
+2026-10-21,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,13,19.8,GR-0318
+2026-10-21,P005,Tubo PVC 4 in x 3 m,Gasfitería,ENTRADA,57,20.27,OC-0319
+2026-10-21,P007,Casco de seguridad,Seguridad,SALIDA,6,14.0,GR-0320
+2026-10-21,P008,Guantes de cuero (par),Seguridad,SALIDA,7,6.5,GR-0321
+2026-10-22,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,30,24.5,GR-0322
+2026-10-22,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,15,38.0,GR-0323
+2026-10-22,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,165,37.96,OC-0324
+2026-10-22,P003,Ladrillo King Kong 18H,Construcción,SALIDA,174,1.1,GR-0325
+2026-10-22,P004,Pintura látex 4 L,Acabados,SALIDA,9,52.0,GR-0326
+2026-10-22,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,8,19.8,GR-0327
+2026-10-22,P007,Casco de seguridad,Seguridad,SALIDA,9,14.0,GR-0328
+2026-10-22,P008,Guantes de cuero (par),Seguridad,SALIDA,10,6.5,GR-0329
+2026-10-22,P009,Clavos 3 in (kg),Ferretería,SALIDA,9,4.8,GR-0330
+2026-10-23,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,9,24.5,GR-0331
+2026-10-23,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,20,38.0,GR-0332
+2026-10-23,P003,Ladrillo King Kong 18H,Construcción,SALIDA,256,1.1,GR-0333
+2026-10-23,P004,Pintura látex 4 L,Acabados,SALIDA,3,52.0,GR-0334
+2026-10-23,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,8,19.8,GR-0335
+2026-10-23,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,2,95.0,GR-0336
+2026-10-23,P007,Casco de seguridad,Seguridad,SALIDA,4,14.0,GR-0337
+2026-10-23,P008,Guantes de cuero (par),Seguridad,SALIDA,17,6.5,GR-0338
+2026-10-23,P008,Guantes de cuero (par),Seguridad,ENTRADA,88,6.43,OC-0339
+2026-10-23,P009,Clavos 3 in (kg),Ferretería,SALIDA,11,4.8,GR-0340
+2026-10-23,P010,Alambre N°16 (kg),Ferretería,SALIDA,6,5.2,GR-0341
+2026-10-24,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,26,24.5,GR-0342
+2026-10-24,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,12,38.0,GR-0343
+2026-10-24,P003,Ladrillo King Kong 18H,Construcción,SALIDA,483,1.1,GR-0344
+2026-10-24,P004,Pintura látex 4 L,Acabados,SALIDA,8,52.0,GR-0345
+2026-10-24,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,5,19.8,GR-0346
+2026-10-24,P007,Casco de seguridad,Seguridad,SALIDA,3,14.0,GR-0347
+2026-10-24,P007,Casco de seguridad,Seguridad,ENTRADA,47,13.73,OC-0348
+2026-10-26,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,13,24.5,GR-0349
+2026-10-26,P001,Cemento Portland 42.5 kg,Construcción,ENTRADA,166,24.14,OC-0350
+2026-10-26,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,23,38.0,GR-0351
+2026-10-26,P003,Ladrillo King Kong 18H,Construcción,SALIDA,280,1.1,GR-0352
+2026-10-26,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,11,19.8,GR-0353
+2026-10-26,P007,Casco de seguridad,Seguridad,SALIDA,8,14.0,GR-0354
+2026-10-26,P009,Clavos 3 in (kg),Ferretería,SALIDA,7,4.8,GR-0355
+2026-10-26,P010,Alambre N°16 (kg),Ferretería,SALIDA,8,5.2,GR-0356
+2026-10-27,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,20,24.5,GR-0357
+2026-10-27,P003,Ladrillo King Kong 18H,Construcción,SALIDA,433,1.1,GR-0358
+2026-10-27,P003,Ladrillo King Kong 18H,Construcción,ENTRADA,3437,1.07,OC-0359
+2026-10-27,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,12,19.8,GR-0360
+2026-10-27,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,4,95.0,GR-0361
+2026-10-27,P007,Casco de seguridad,Seguridad,SALIDA,4,14.0,GR-0362
+2026-10-27,P008,Guantes de cuero (par),Seguridad,SALIDA,17,6.5,GR-0363
+2026-10-27,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0364
+2026-10-27,P010,Alambre N°16 (kg),Ferretería,SALIDA,10,5.2,GR-0365
+2026-10-28,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,10,24.5,GR-0366
+2026-10-28,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,31,38.0,GR-0367
+2026-10-28,P003,Ladrillo King Kong 18H,Construcción,SALIDA,243,1.1,GR-0368
+2026-10-28,P004,Pintura látex 4 L,Acabados,SALIDA,10,52.0,GR-0369
+2026-10-28,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,10,19.8,GR-0370
+2026-10-28,P005,Tubo PVC 4 in x 3 m,Gasfitería,ENTRADA,60,20.05,OC-0371
+2026-10-28,P008,Guantes de cuero (par),Seguridad,SALIDA,12,6.5,GR-0372
+2026-10-28,P010,Alambre N°16 (kg),Ferretería,SALIDA,4,5.2,GR-0373
+2026-10-28,P010,Alambre N°16 (kg),Ferretería,ENTRADA,65,5.25,OC-0374
+2026-10-29,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,33,38.0,GR-0375
+2026-10-29,P003,Ladrillo King Kong 18H,Construcción,SALIDA,278,1.1,GR-0376
+2026-10-29,P004,Pintura látex 4 L,Acabados,SALIDA,11,52.0,GR-0377
+2026-10-29,P004,Pintura látex 4 L,Acabados,ENTRADA,59,51.55,OC-0378
+2026-10-29,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,14,19.8,GR-0379
+2026-10-29,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,3,95.0,GR-0380
+2026-10-29,P007,Casco de seguridad,Seguridad,SALIDA,6,14.0,GR-0381
+2026-10-30,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,26,24.5,GR-0382
+2026-10-30,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,15,38.0,GR-0383
+2026-10-30,P004,Pintura látex 4 L,Acabados,SALIDA,5,52.0,GR-0384
+2026-10-30,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,13,19.8,GR-0385
+2026-10-30,P007,Casco de seguridad,Seguridad,SALIDA,8,14.0,GR-0386
+2026-10-30,P010,Alambre N°16 (kg),Ferretería,SALIDA,3,5.2,GR-0387
+2026-10-31,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,30,24.5,GR-0388
+2026-10-31,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,24,38.0,GR-0389
+2026-10-31,P009,Clavos 3 in (kg),Ferretería,SALIDA,15,4.8,GR-0390
+2026-10-31,P010,Alambre N°16 (kg),Ferretería,SALIDA,10,5.2,GR-0391
+2026-11-02,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,16,24.5,GR-0392
+2026-11-02,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,152,37.08,OC-0393
+2026-11-02,P003,Ladrillo King Kong 18H,Construcción,SALIDA,354,1.1,GR-0394
+2026-11-02,P004,Pintura látex 4 L,Acabados,SALIDA,12,52.0,GR-0395
+2026-11-02,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,11,19.8,GR-0396
+2026-11-02,P007,Casco de seguridad,Seguridad,SALIDA,4,14.0,GR-0397
+2026-11-02,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0398
+2026-11-02,P010,Alambre N°16 (kg),Ferretería,SALIDA,8,5.2,GR-0399
+2026-11-03,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,30,24.5,GR-0400
+2026-11-03,P001,Cemento Portland 42.5 kg,Construcción,ENTRADA,175,24.43,OC-0401
+2026-11-03,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,27,38.0,GR-0402
+2026-11-03,P003,Ladrillo King Kong 18H,Construcción,SALIDA,499,1.1,GR-0403
+2026-11-03,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,13,19.8,GR-0404
+2026-11-03,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,4,95.0,GR-0405
+2026-11-03,P007,Casco de seguridad,Seguridad,SALIDA,3,14.0,GR-0406
+2026-11-03,P009,Clavos 3 in (kg),Ferretería,SALIDA,9,4.8,GR-0407
+2026-11-03,P009,Clavos 3 in (kg),Ferretería,ENTRADA,70,4.85,OC-0408
+2026-11-03,P010,Alambre N°16 (kg),Ferretería,SALIDA,6,5.2,GR-0409
+2026-11-04,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,13,38.0,GR-0410
+2026-11-04,P003,Ladrillo King Kong 18H,Construcción,SALIDA,424,1.1,GR-0411
+2026-11-04,P008,Guantes de cuero (par),Seguridad,SALIDA,7,6.5,GR-0412
+2026-11-04,P009,Clavos 3 in (kg),Ferretería,SALIDA,10,4.8,GR-0413
+2026-11-04,P010,Alambre N°16 (kg),Ferretería,SALIDA,9,5.2,GR-0414
+2026-11-05,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,29,24.5,GR-0415
+2026-11-05,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,21,38.0,GR-0416
+2026-11-05,P003,Ladrillo King Kong 18H,Construcción,SALIDA,279,1.1,GR-0417
+2026-11-05,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,13,19.8,GR-0418
+2026-11-05,P008,Guantes de cuero (par),Seguridad,SALIDA,14,6.5,GR-0419
+2026-11-06,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,14,38.0,GR-0420
+2026-11-06,P003,Ladrillo King Kong 18H,Construcción,SALIDA,268,1.1,GR-0421
+2026-11-06,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,4,19.8,GR-0422
+2026-11-06,P005,Tubo PVC 4 in x 3 m,Gasfitería,ENTRADA,83,19.52,OC-0423
+2026-11-06,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,4,95.0,GR-0424
+2026-11-06,P009,Clavos 3 in (kg),Ferretería,SALIDA,12,4.8,GR-0425
+2026-11-06,P010,Alambre N°16 (kg),Ferretería,SALIDA,8,5.2,GR-0426
+2026-11-07,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,16,24.5,GR-0427
+2026-11-07,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,27,38.0,GR-0428
+2026-11-07,P003,Ladrillo King Kong 18H,Construcción,SALIDA,489,1.1,GR-0429
+2026-11-07,P004,Pintura látex 4 L,Acabados,SALIDA,3,52.0,GR-0430
+2026-11-07,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,9,19.8,GR-0431
+2026-11-07,P008,Guantes de cuero (par),Seguridad,SALIDA,11,6.5,GR-0432
+2026-11-07,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0433
+2026-11-09,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,17,24.5,GR-0434
+2026-11-09,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,24,38.0,GR-0435
+2026-11-09,P003,Ladrillo King Kong 18H,Construcción,SALIDA,378,1.1,GR-0436
+2026-11-09,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,5,95.0,GR-0437
+2026-11-09,P007,Casco de seguridad,Seguridad,SALIDA,10,14.0,GR-0438
+2026-11-09,P010,Alambre N°16 (kg),Ferretería,SALIDA,6,5.2,GR-0439
+2026-11-10,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,23,38.0,GR-0440
+2026-11-10,P003,Ladrillo King Kong 18H,Construcción,SALIDA,174,1.1,GR-0441
+2026-11-10,P004,Pintura látex 4 L,Acabados,SALIDA,7,52.0,GR-0442
+2026-11-10,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,7,19.8,GR-0443
+2026-11-10,P007,Casco de seguridad,Seguridad,SALIDA,4,14.0,GR-0444
+2026-11-10,P007,Casco de seguridad,Seguridad,ENTRADA,59,14.27,OC-0445
+2026-11-11,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,17,24.5,GR-0446
+2026-11-11,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,35,38.0,GR-0447
+2026-11-11,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,140,37.98,OC-0448
+2026-11-11,P003,Ladrillo King Kong 18H,Construcción,SALIDA,294,1.1,GR-0449
+2026-11-11,P003,Ladrillo King Kong 18H,Construcción,ENTRADA,3033,1.08,OC-0450
+2026-11-11,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,13,19.8,GR-0451
+2026-11-11,P007,Casco de seguridad,Seguridad,SALIDA,6,14.0,GR-0452
+2026-11-11,P008,Guantes de cuero (par),Seguridad,SALIDA,5,6.5,GR-0453
+2026-11-12,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,24,24.5,GR-0454
+2026-11-12,P003,Ladrillo King Kong 18H,Construcción,SALIDA,235,1.1,GR-0455
+2026-11-12,P004,Pintura látex 4 L,Acabados,SALIDA,4,52.0,GR-0456
+2026-11-12,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,5,95.0,GR-0457
+2026-11-12,P007,Casco de seguridad,Seguridad,SALIDA,4,14.0,GR-0458
+2026-11-12,P008,Guantes de cuero (par),Seguridad,SALIDA,17,6.5,GR-0459
+2026-11-12,P009,Clavos 3 in (kg),Ferretería,SALIDA,11,4.8,GR-0460
+2026-11-12,P010,Alambre N°16 (kg),Ferretería,SALIDA,3,5.2,GR-0461
+2026-11-13,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,14,38.0,GR-0462
+2026-11-13,P003,Ladrillo King Kong 18H,Construcción,SALIDA,472,1.1,GR-0463
+2026-11-13,P004,Pintura látex 4 L,Acabados,SALIDA,3,52.0,GR-0464
+2026-11-13,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,7,19.8,GR-0465
+2026-11-13,P008,Guantes de cuero (par),Seguridad,ENTRADA,87,6.32,OC-0466
+2026-11-13,P010,Alambre N°16 (kg),Ferretería,SALIDA,4,5.2,GR-0467
+2026-11-13,P010,Alambre N°16 (kg),Ferretería,ENTRADA,64,5.28,OC-0468
+2026-11-14,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,16,24.5,GR-0469
+2026-11-14,P003,Ladrillo King Kong 18H,Construcción,SALIDA,305,1.1,GR-0470
+2026-11-14,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,9,19.8,GR-0471
+2026-11-14,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,3,95.0,GR-0472
+2026-11-14,P007,Casco de seguridad,Seguridad,SALIDA,10,14.0,GR-0473
+2026-11-14,P008,Guantes de cuero (par),Seguridad,SALIDA,15,6.5,GR-0474
+2026-11-14,P009,Clavos 3 in (kg),Ferretería,SALIDA,14,4.8,GR-0475
+2026-11-16,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,29,38.0,GR-0476
+2026-11-16,P003,Ladrillo King Kong 18H,Construcción,SALIDA,351,1.1,GR-0477
+2026-11-16,P004,Pintura látex 4 L,Acabados,SALIDA,9,52.0,GR-0478
+2026-11-16,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,7,19.8,GR-0479
+2026-11-16,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,4,95.0,GR-0480
+2026-11-16,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,ENTRADA,42,96.46,OC-0481
+2026-11-16,P009,Clavos 3 in (kg),Ferretería,SALIDA,13,4.8,GR-0482
+2026-11-16,P009,Clavos 3 in (kg),Ferretería,ENTRADA,80,4.87,OC-0483
+2026-11-17,P003,Ladrillo King Kong 18H,Construcción,SALIDA,198,1.1,GR-0484
+2026-11-17,P004,Pintura látex 4 L,Acabados,SALIDA,10,52.0,GR-0485
+2026-11-17,P004,Pintura látex 4 L,Acabados,ENTRADA,55,50.88,OC-0486
+2026-11-17,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,5,95.0,GR-0487
+2026-11-17,P008,Guantes de cuero (par),Seguridad,SALIDA,7,6.5,GR-0488
+2026-11-17,P009,Clavos 3 in (kg),Ferretería,SALIDA,12,4.8,GR-0489
+2026-11-18,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,19,24.5,GR-0490
+2026-11-18,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,22,38.0,GR-0491
+2026-11-18,P004,Pintura látex 4 L,Acabados,SALIDA,3,52.0,GR-0492
+2026-11-18,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,8,19.8,GR-0493
+2026-11-18,P008,Guantes de cuero (par),Seguridad,SALIDA,12,6.5,GR-0494
+2026-11-18,P009,Clavos 3 in (kg),Ferretería,SALIDA,15,4.8,GR-0495
+2026-11-19,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,19,24.5,GR-0496
+2026-11-19,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,30,38.0,GR-0497
+2026-11-19,P003,Ladrillo King Kong 18H,Construcción,SALIDA,420,1.1,GR-0498
+2026-11-19,P003,Ladrillo King Kong 18H,Construcción,ENTRADA,3637,1.12,OC-0499
+2026-11-19,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,14,19.8,GR-0500
+2026-11-19,P007,Casco de seguridad,Seguridad,SALIDA,4,14.0,GR-0501
+2026-11-19,P008,Guantes de cuero (par),Seguridad,SALIDA,6,6.5,GR-0502
+2026-11-19,P010,Alambre N°16 (kg),Ferretería,SALIDA,3,5.2,GR-0503
+2026-11-20,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,23,24.5,GR-0504
+2026-11-20,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,32,38.0,GR-0505
+2026-11-20,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,163,37.27,OC-0506
+2026-11-20,P003,Ladrillo King Kong 18H,Construcción,SALIDA,247,1.1,GR-0507
+2026-11-20,P004,Pintura látex 4 L,Acabados,SALIDA,9,52.0,GR-0508
+2026-11-20,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,2,95.0,GR-0509
+2026-11-20,P008,Guantes de cuero (par),Seguridad,SALIDA,6,6.5,GR-0510
+2026-11-20,P009,Clavos 3 in (kg),Ferretería,SALIDA,11,4.8,GR-0511
+2026-11-21,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,28,24.5,GR-0512
+2026-11-21,P001,Cemento Portland 42.5 kg,Construcción,ENTRADA,136,24.27,OC-0513
+2026-11-21,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,32,38.0,GR-0514
+2026-11-21,P003,Ladrillo King Kong 18H,Construcción,SALIDA,235,1.1,GR-0515
+2026-11-21,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,3,95.0,GR-0516
+2026-11-21,P007,Casco de seguridad,Seguridad,SALIDA,9,14.0,GR-0517
+2026-11-21,P009,Clavos 3 in (kg),Ferretería,SALIDA,14,4.8,GR-0518
+2026-11-23,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,30,24.5,GR-0519
+2026-11-23,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,29,38.0,GR-0520
+2026-11-23,P003,Ladrillo King Kong 18H,Construcción,SALIDA,414,1.1,GR-0521
+2026-11-23,P004,Pintura látex 4 L,Acabados,SALIDA,8,52.0,GR-0522
+2026-11-23,P007,Casco de seguridad,Seguridad,SALIDA,9,14.0,GR-0523
+2026-11-23,P008,Guantes de cuero (par),Seguridad,SALIDA,17,6.5,GR-0524
+2026-11-24,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,26,24.5,GR-0525
+2026-11-24,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,21,38.0,GR-0526
+2026-11-24,P003,Ladrillo King Kong 18H,Construcción,SALIDA,366,1.1,GR-0527
+2026-11-24,P004,Pintura látex 4 L,Acabados,SALIDA,5,52.0,GR-0528
+2026-11-24,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,10,19.8,GR-0529
+2026-11-24,P005,Tubo PVC 4 in x 3 m,Gasfitería,ENTRADA,79,19.95,OC-0530
+2026-11-24,P007,Casco de seguridad,Seguridad,SALIDA,5,14.0,GR-0531
+2026-11-24,P009,Clavos 3 in (kg),Ferretería,SALIDA,4,4.8,GR-0532
+2026-11-25,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,29,24.5,GR-0533
+2026-11-25,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,17,38.0,GR-0534
+2026-11-25,P003,Ladrillo King Kong 18H,Construcción,SALIDA,276,1.1,GR-0535
+2026-11-25,P004,Pintura látex 4 L,Acabados,SALIDA,10,52.0,GR-0536
+2026-11-25,P007,Casco de seguridad,Seguridad,SALIDA,10,14.0,GR-0537
+2026-11-25,P008,Guantes de cuero (par),Seguridad,SALIDA,14,6.5,GR-0538
+2026-11-25,P010,Alambre N°16 (kg),Ferretería,SALIDA,4,5.2,GR-0539
+2026-11-26,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,28,24.5,GR-0540
+2026-11-26,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,16,38.0,GR-0541
+2026-11-26,P004,Pintura látex 4 L,Acabados,SALIDA,4,52.0,GR-0542
+2026-11-26,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,4,19.8,GR-0543
+2026-11-26,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,5,95.0,GR-0544
+2026-11-26,P007,Casco de seguridad,Seguridad,SALIDA,6,14.0,GR-0545
+2026-11-26,P007,Casco de seguridad,Seguridad,ENTRADA,53,14.1,OC-0546
+2026-11-26,P008,Guantes de cuero (par),Seguridad,SALIDA,12,6.5,GR-0547
+2026-11-26,P009,Clavos 3 in (kg),Ferretería,SALIDA,15,4.8,GR-0548
+2026-11-26,P010,Alambre N°16 (kg),Ferretería,SALIDA,7,5.2,GR-0549
+2026-11-27,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,15,24.5,GR-0550
+2026-11-27,P001,Cemento Portland 42.5 kg,Construcción,ENTRADA,131,24.65,OC-0551
+2026-11-27,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,17,38.0,GR-0552
+2026-11-27,P003,Ladrillo King Kong 18H,Construcción,SALIDA,370,1.1,GR-0553
+2026-11-27,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,10,19.8,GR-0554
+2026-11-27,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,5,95.0,GR-0555
+2026-11-27,P008,Guantes de cuero (par),Seguridad,SALIDA,15,6.5,GR-0556
+2026-11-27,P010,Alambre N°16 (kg),Ferretería,SALIDA,7,5.2,GR-0557
+2026-11-28,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,16,24.5,GR-0558
+2026-11-28,P002,Fierro corrugado 1/2 in,Construcción,SALIDA,15,38.0,GR-0559
+2026-11-28,P002,Fierro corrugado 1/2 in,Construcción,ENTRADA,171,38.97,OC-0560
+2026-11-28,P003,Ladrillo King Kong 18H,Construcción,SALIDA,243,1.1,GR-0561
+2026-11-28,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,8,19.8,GR-0562
+2026-11-28,P007,Casco de seguridad,Seguridad,SALIDA,7,14.0,GR-0563
+2026-11-28,P008,Guantes de cuero (par),Seguridad,SALIDA,7,6.5,GR-0564
+2026-11-28,P008,Guantes de cuero (par),Seguridad,ENTRADA,83,6.64,OC-0565
+2026-11-28,P009,Clavos 3 in (kg),Ferretería,SALIDA,8,4.8,GR-0566
+2026-11-28,P009,Clavos 3 in (kg),Ferretería,ENTRADA,85,4.71,OC-0567
+2026-11-30,P001,Cemento Portland 42.5 kg,Construcción,SALIDA,11,24.5,GR-0568
+2026-11-30,P003,Ladrillo King Kong 18H,Construcción,SALIDA,360,1.1,GR-0569
+2026-11-30,P004,Pintura látex 4 L,Acabados,SALIDA,5,52.0,GR-0570
+2026-11-30,P005,Tubo PVC 4 in x 3 m,Gasfitería,SALIDA,4,19.8,GR-0571
+2026-11-30,P006,Cable eléctrico 2.5 mm (rollo),Electricidad,SALIDA,6,95.0,GR-0572
+2026-11-30,P007,Casco de seguridad,Seguridad,SALIDA,3,14.0,GR-0573
+2026-11-30,P008,Guantes de cuero (par),Seguridad,SALIDA,8,6.5,GR-0574
+2026-11-30,P009,Clavos 3 in (kg),Ferretería,SALIDA,6,4.8,GR-0575
+2026-11-30,P010,Alambre N°16 (kg),Ferretería,SALIDA,7,5.2,GR-0576
